@@ -1,3 +1,13 @@
+@import url("https://cdn.web-fonts.ge/fonts/bpg-boxo-boxo/css/bpg-boxo-boxo.min.css");
+@font-face {
+    font-family: 'geo-1';
+    src: url('../fonts/bpg-classic-medium-webfont.eot'); /* IE9 Compat Modes */
+    src: url('../fonts/bpg-classic-medium-webfont.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+         url('../fonts/bpg-classic-medium-webfont.woff2') format('woff2'), /* Super Modern Browsers */
+         url('../fonts/bpg-classic-medium-webfont.woff') format('woff'), /* Pretty Modern Browsers */
+         url('../fonts/bpg-classic-medium-webfont.ttf') format('truetype'), /* Safari, Android, iOS */
+         url('../fonts/bpg-classic-medium-webfont.svg#bpg_classic_mediumregular') format('svg'); /* Legacy iOS */
+}
 * {
 	margin: 0;
 	padding: 0;
@@ -63,4 +73,10 @@ h1 {
 }
 .cube-gray {
 	margin-bottom: 40px;
+}
+section h1, h2 {
+	font-family: "BPG Boxo-Boxo", sans-serif;
+}
+p {
+	font-family: 'geo-1';
 }
