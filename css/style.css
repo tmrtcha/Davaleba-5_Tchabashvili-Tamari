@@ -37,3 +37,30 @@ button {
 nav li,header a img {
 	margin: 20px;
 }
+.cards {
+	display: flex;
+	gap: 30px;
+	align-content: mid;
+}
+section {
+	padding: 240px;
+}
+h1 {
+	padding-bottom: 50px ;
+}
+.cube-gray {
+	width: 70px;
+	height: 70px;
+	background-color: #F9F9F9;
+}
+.cube-blue {
+	width: 70px;
+	height: 70px;
+	background-color: #0A22F4;
+}
+.cube-blue {
+	margin-bottom: 40px;
+}
+.cube-gray {
+	margin-bottom: 40px;
+}
